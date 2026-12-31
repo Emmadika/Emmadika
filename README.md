@@ -39,3 +39,4 @@ Atlanta, GA (Remote) · [LinkedIn](https://linkedin.com/in/emmaculatedika)
 
 - [Data Engineering Projects](https://github.com/Emmadika/data-engineering-projects)
 - [Agentic AI Projects](https://github.com/Emmadika/agentic-ai-projects)
+- [ML & Analytics Projects](https://github.com/Emmadika/ml-and-analytics-projects)
